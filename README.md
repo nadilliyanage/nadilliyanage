@@ -36,6 +36,7 @@ I am always open to discussing new ideas, collaboration and opportunities to bui
 
 ## 🛠️ Tech Stack
 
+<!-- STACK:START -->
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | <img src="https://skillicons.dev/icons?i=js,java,kotlin,py" alt="JavaScript, Java, Kotlin, Python" /> |
@@ -43,7 +44,7 @@ I am always open to discussing new ideas, collaboration and opportunities to bui
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Node.js, Express, Spring Boot" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman, Figma" /> |
-
+<!-- STACK:END -->
 
 ## 📊 GitHub Analytics
 
