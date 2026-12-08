@@ -132,16 +132,28 @@ def table(icons):
     return "\n".join(rows)
 
 
+def split_readme(readme):
+    """Return the text before and after the part that holds the table."""
+    if START in readme and END in readme:
+        before, rest = readme.split(START, 1)
+        return before, rest.split(END, 1)[1]
+    # No markers yet: take over the body of the "Tech Stack" section.
+    heading = re.search(r"(?m)^##(?!#).*Tech Stack.*\n", readme)
+    if not heading:
+        sys.exit("Add a '## Tech Stack' heading to README.md")
+    rest = readme[heading.end():]
+    following = re.search(r"(?m)^(## |---[ \t\r]*$)", rest)
+    after = rest[following.start():] if following else ""
+    return readme[:heading.end()] + "\n", "\n\n" + after
+
+
 def main():
     icons = scan(os.environ.get("GITHUB_REPOSITORY_OWNER", "nadilliyanage"))
     if not icons:
         sys.exit("Nothing detected, README left unchanged.")
     with open("README.md", encoding="utf-8") as f:
         readme = f.read()
-    if START not in readme or END not in readme:
-        sys.exit("STACK markers are missing from README.md")
-    before, rest = readme.split(START, 1)
-    after = rest.split(END, 1)[1]
+    before, after = split_readme(readme)
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(f"{before}{START}\n{table(icons | set(ALWAYS))}\n{END}{after}")
 
