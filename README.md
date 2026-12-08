@@ -27,12 +27,13 @@ I am a software engineer specializing in full-stack web development. I design an
 - **Frontend:** React, JavaScript, Tailwind CSS
 - **Backend:** Node.js, Python
 - **Databases:** MongoDB, PostgreSQL
-- **DevOps:** Docker, GitHub Actions, Azure, DigitalOcean
+- **DevOps:** Docker, GitHub Actions, DigitalOcean
 
 ### Professional Interests
 UI/UX design, open-source software and clean architecture
 
 I am always open to discussing new ideas, collaboration and opportunities to build software that makes a measurable difference.
+
 ## 🛠️ Tech Stack
 
 | Area | Technologies |
@@ -42,6 +43,7 @@ I am always open to discussing new ideas, collaboration and opportunities to bui
 | **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Node.js, Express, Spring Boot" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman, Figma" /> |
+
 
 ## 📊 GitHub Analytics
 
