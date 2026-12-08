@@ -39,11 +39,12 @@ I am always open to discussing new ideas, collaboration and opportunities to bui
 <!-- STACK:START -->
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=js,java,kotlin,py" alt="JavaScript, Java, Kotlin, Python" /> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,tailwind,bootstrap" alt="React, Tailwind CSS, Bootstrap" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring" alt="Node.js, Express, Spring Boot" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
-| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman, Figma" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,java,kotlin,py,html,css" alt="js, java, kotlin, py, html, css" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,tailwind,materialui" alt="react, vite, tailwind, materialui" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,spring,flask" alt="nodejs, express, spring, flask" /> |
+| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" alt="mongodb, mysql, firebase" /> |
+| **Mobile & DevOps** | <img src="https://skillicons.dev/icons?i=androidstudio,gradle,docker,kafka" alt="androidstudio, gradle, docker, kafka" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,jest" alt="git, github, vscode, postman, figma, jest" /> |
 <!-- STACK:END -->
 
 ## 📊 GitHub Analytics
