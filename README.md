@@ -43,14 +43,6 @@ I am always open to discussing new ideas, collaboration and opportunities to bui
 | **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql" alt="MongoDB, MySQL" /> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Git, GitHub, VS Code, Postman, Figma" /> |
 
-## 📌 Featured Projects
-
-<p align="center">
-  <a href="https://github.com/nadilliyanage/Food-Delivery-System"><img src="https://github-stats-extended.vercel.app/api/pin/?username=nadilliyanage&repo=Food-Delivery-System&theme=tokyonight&hide_border=true" alt="Food Delivery System" /></a>
-  <a href="https://github.com/nadilliyanage/MADProject"><img src="https://github-stats-extended.vercel.app/api/pin/?username=nadilliyanage&repo=MADProject&theme=tokyonight&hide_border=true" alt="MADProject" /></a>
-  <a href="https://github.com/nadilliyanage/ToDoist"><img src="https://github-stats-extended.vercel.app/api/pin/?username=nadilliyanage&repo=ToDoist&theme=tokyonight&hide_border=true" alt="ToDoist" /></a>
-</p>
-
 ## 📊 GitHub Analytics
 
 <p align="center">
